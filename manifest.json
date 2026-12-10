@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "jlat.overview",
+  "name": "Overview",
+  "version": "1.0.0",
+  "author": "jlat",
+  "description": "See every open window by screen and workspace, and switch apps across all of them.",
+  "kinds": ["overlay"],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "Overview.qml"
+  }
+}

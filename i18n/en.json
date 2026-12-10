@@ -1,0 +1,8 @@
+{
+  "switcher.title": "Open apps",
+  "expose.title": "All windows",
+  "hint.switcher": "Super+Alt+Tab moves · Enter opens · Esc closes",
+  "hint.expose": "Arrow keys move · Enter opens · Esc closes",
+  "section": "%1 · %2",
+  "empty": "Nothing is open"
+}
